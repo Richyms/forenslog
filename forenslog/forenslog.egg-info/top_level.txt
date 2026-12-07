@@ -1,4 +1,0 @@
-forenslog
-samples
-tests
-venv

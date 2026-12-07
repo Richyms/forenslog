@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: forenslog
-Version: 1.0.0
-Summary: CLI para normalización de logs de servidor web con verificación de integridad forense
-Requires-Python: >=3
