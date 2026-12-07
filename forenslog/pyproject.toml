@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forenslog"
+version = "1.0.0"
+description = "CLI para normalización de logs de servidor web con verificación de integridad forense"
+requires-python = ">=3"
+dependencies = []
+
+[project.scripts]
+forenslog = "forenslog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

@@ -1,0 +1,5 @@
+[2026-12-06 10:02:00] "GET /api/v1/routes/ HTTP/1.1" 200 3072
+[2026-12-06 10:02:01] "POST /api/v1/auth/login/ HTTP/1.1" 200 512
+[2026-12-06 10:02:02] "GET /api/v1/places/?city=CDMX HTTP/1.1" 200 8192
+[2026-12-06 10:02:03] "DELETE /api/v1/routes/7/ HTTP/1.1" 403 128
+[2026-12-06 10:02:04] "GET /api/v1/unknown/ HTTP/1.1" 404 64

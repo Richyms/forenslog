@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "source_file": "C:\\Users\\ricar\\Documents\\Escom\\9no Semestre\\Ciberforense\\Herramienta\\forenslog\\samples\\test.log",
+    "format_detected": "Apache",
+    "hash_pre": "57792e317e98c36124d3f5e1cc682d3369f64614721a973b67249046ac965f51",
+    "hash_post": "57792e317e98c36124d3f5e1cc682d3369f64614721a973b67249046ac965f51",
+    "integrity_verified": true
+  },
+  "entries": [
+    {
+      "line_number": 1,
+      "timestamp": "2000-10-10T20:55:36+00:00",
+      "source_ip": "127.0.0.1",
+      "method": "GET",
+      "path": "/apache_pb.gif",
+      "protocol": "HTTP/1.0",
+      "status_code": 200,
+      "response_size": 2326,
+      "raw_line": "127.0.0.1 - frank [10/Oct/2000:13:55:36 -0700] \"GET /apache_pb.gif HTTP/1.0\" 200 2326",
+      "parse_warning": false,
+      "integrity_warning": false
+    }
+  ]
+}

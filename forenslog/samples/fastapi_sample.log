@@ -1,0 +1,5 @@
+INFO:     192.168.0.10:45001 - "GET /api/v2/items HTTP/1.1" 200 OK
+INFO:     192.168.0.11:45002 - "POST /api/v2/items HTTP/1.1" 201 OK
+INFO:     192.168.0.10:45003 - "GET /api/v2/items/99 HTTP/1.1" 404 OK
+INFO:     10.0.0.1:45004 - "PUT /api/v2/items/5 HTTP/1.1" 200 OK
+INFO:     10.0.0.2:45005 - "DELETE /api/v2/items/5 HTTP/1.1" 204 OK
